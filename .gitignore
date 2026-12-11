@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+demo_queries.py
+migrate.py
+New Text Document.txt
+review-notes.md
+supabase_to_mongodb_v2.ipynb
+

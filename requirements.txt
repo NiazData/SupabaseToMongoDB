@@ -1,0 +1,5 @@
+# Python 3.10+
+supabase
+pymongo
+python-dotenv
+python-dateutil
